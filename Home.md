@@ -1,0 +1,6 @@
+Des sources pour le projet : 
+
+- <http://www-lisic.univ-littoral.fr/~poty/Files/Geometrie.pdf>
+- <http://rvirtual.free.fr/programmation/java3d/chap1/chap1.html>
+- <http://www.java3d.org/position.html>
+- <https://download.java.net/media/java3d/javadoc/1.4.0/javax/media/j3d/doc-files/intro.html>
